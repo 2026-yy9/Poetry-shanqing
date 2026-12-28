@@ -41,6 +41,3 @@
 
 直接双击 `index.html`，或在本目录运行 `python3 -m http.server 8000` 后打开 http://localhost:8000 。
 
-## 许可证 / License
-
-本项目采用 [MIT License](LICENSE) 开源，版权所有 © 2026 MineHex。
