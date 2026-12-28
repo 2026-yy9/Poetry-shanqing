@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>元曲 · 山青水秀</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="yuanqu" data-category="yuanqu">
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">山青水秀</a>
+            <nav class="nav-links">
+                <a data-nav="home" href="index.html">首页</a>
+                <a data-nav="tangshi" href="tangshi.html">唐诗</a>
+                <a data-nav="songci" href="songci.html">宋词</a>
+                <a data-nav="yuanqu" href="yuanqu.html">元曲</a>
+                <a data-nav="shiren" href="shiren.html">诗人</a>
+            </nav>
+            <div id="nav-auth" class="nav-auth"></div>
+        </div>
+    </header>
+    <main class="wrap">
+        <section class="page-head">
+            <h1>元曲</h1>
+            <p>散曲小令，质朴真切。</p>
+            <div class="search-bar"><input id="search-input" type="search" placeholder="在本类中搜索诗题、诗人或诗句"></div>
+        </section>
+        <div id="category-grid" class="grid"></div>
+        <section class="comments page-comments">
+            <h2 class="section-title">元曲评论区</h2>
+            <p class="comments-desc">聊聊你最喜欢的元曲、作家或读后感。</p>
+            <div id="page-comments" data-comment-key="page:yuanqu"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© <span id="year"></span> MineHex</p>
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

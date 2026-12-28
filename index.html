@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>山青水秀</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">山青水秀</a>
+            <nav class="nav-links">
+                <a data-nav="home" href="index.html">首页</a>
+                <a data-nav="tangshi" href="tangshi.html">唐诗</a>
+                <a data-nav="songci" href="songci.html">宋词</a>
+                <a data-nav="yuanqu" href="yuanqu.html">元曲</a>
+                <a data-nav="shiren" href="shiren.html">诗人</a>
+            </nav>
+            <div id="nav-auth" class="nav-auth"></div>
+        </div>
+    </header>
+    <main class="wrap">
+        <section id="carousel" class="carousel" aria-label="首页轮播">
+            <div class="slide active"><img src="images/slide1.jpg" alt="桂林漓江：青峰倒影江面，晨雾缭绕">
+                <div class="slide-caption"><span class="slide-kicker">山青水秀 · SHAN QING SHUI XIU</span>
+                    <h2>漓江山水</h2>
+                    <p>江作青罗带，山如碧玉簪。</p><a class="slide-btn" href="tangshi.html">开始读唐诗</a>
+                </div>
+            </div>
+            <div class="slide"><img src="images/slide2.jpg" alt="江南水乡：白墙黛瓦、小桥流水与垂柳">
+                <div class="slide-caption"><span class="slide-kicker">江南水乡</span>
+                    <h2>小桥流水人家</h2>
+                    <p>春水碧于天，画船听雨眠。</p><a class="slide-btn" href="songci.html">走进宋词</a>
+                </div>
+            </div>
+            <div class="slide"><img src="images/slide3.jpg" alt="梯田云海日出：层层水田反光">
+                <div class="slide-caption"><span class="slide-kicker">梯田云海</span>
+                    <h2>山水之间</h2>
+                    <p>云海翻腾处，梯田映朝晖。</p><a class="slide-btn" href="yuanqu.html">品读元曲</a>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-prev" type="button" aria-label="上一张">‹</button>
+            <button class="carousel-btn carousel-next" type="button" aria-label="下一张">›</button>
+            <div class="carousel-dots"></div>
+        </section>
+        <section class="hero-search">
+            <h1>山青水秀</h1>
+            <p class="tagline">山青水秀 · 唐诗 / 宋词 / 元曲</p>
+            <div class="search-bar"><input id="search-input" type="search" placeholder="搜诗题、诗人或诗句，如：明月 / 李白 / 秋思">
+                <button id="search-btn" class="btn btn-primary" type="button">搜索</button>
+            </div>
+        </section>
+        <div id="search-results"></div>
+        <section id="today-poem" class="today"></section>
+        <section>
+            <h2 class="section-title">分类浏览</h2>
+            <div class="grid grid-3">
+                <a class="cat-card" href="tangshi.html">
+                    <h3>唐诗</h3>
+                    <p>盛唐气象，山水与边塞</p>
+                </a>
+                <a class="cat-card" href="songci.html">
+                    <h3>宋词</h3>
+                    <p>豪放与婉约，词韵悠长</p>
+                </a>
+                <a class="cat-card" href="yuanqu.html">
+                    <h3>元曲</h3>
+                    <p>散曲小令，质朴真切</p>
+                </a>
+            </div>
+        </section>
+        <section>
+            <h2 class="section-title">精选诗词</h2>
+            <div id="featured-grid" class="grid"></div>
+        </section>
+        <section class="video-section">
+            <h2 class="section-title">诗词影像</h2>
+            <video controls preload="metadata" poster="images/slide1.jpg">
+                <source src="videos/hero.mp4" type="video/mp4">
+                你的浏览器不支持视频播放。
+            </video>
+            <p class="form-note">视频文件位于 videos/hero.mp4，可替换为你自己的诗词影像。</p>
+        </section>
+        <section class="comments">
+            <h2 class="section-title">留言板</h2>
+            <div id="guestbook"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© <span id="year"></span> MineHex</p>
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

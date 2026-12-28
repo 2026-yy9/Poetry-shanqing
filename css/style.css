@@ -1,0 +1,300 @@
+:root{--bg:#f2efe9;--card:#fffdf8;--text:#1c1f22;--muted:#5f666d;--accent:#16181b;
+--on-accent:#ffffff;--border:#ddd5c6;--header:rgba(242,239,233,.92);--radius:20px;
+--font:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC","Songti SC","SimSun",serif}
+.card,.cat-card{box-shadow:0 1px 3px rgba(0,0,0,.05);transition:transform .2s,box-shadow .2s}
+.card:hover,.cat-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.tag{background:#111}.hero-search h1{letter-spacing:.02em}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;gap:24px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{font-size:22px;font-weight:700;color:var(--text);letter-spacing:.08em}
+.nav-links{display:flex;gap:18px;flex:1;flex-wrap:wrap}
+.nav-links a{color:var(--muted);padding:4px 2px}
+.nav-links a.active{color:var(--accent);border-bottom:2px solid var(--accent)}
+.nav-auth{display:flex;align-items:center;gap:12px}
+.nav-user{color:var(--muted);font-size:14px}
+.btn{display:inline-block;border:1px solid var(--border);background:transparent;color:var(--text);
+padding:7px 18px;border-radius:999px;cursor:pointer;font-size:15px;font-family:inherit}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn-ghost{padding:5px 14px}.btn-block{width:100%;padding:12px}
+main{padding:28px 0 56px}
+.carousel{position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;aspect-ratio:16/7;min-height:320px;background:#111;box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+.slide.active{opacity:1;pointer-events:auto}
+.slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform 6s ease}.slide.active img{transform:scale(1.09)}.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,16,.62) 0%,rgba(10,12,16,.28) 45%,rgba(10,12,16,0) 75%),linear-gradient(0deg,rgba(10,12,16,.45),transparent 55%)}
+.slide-caption{position:absolute;z-index:2;left:48px;bottom:52px;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45);max-width:620px}.slide-kicker{display:inline-block;padding:5px 12px;margin-bottom:14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:12px;letter-spacing:.28em;background:rgba(255,255,255,.12);backdrop-filter:blur(6px)}.slide-btn{display:inline-block;margin-top:18px;padding:11px 22px;border-radius:999px;background:#f97316;color:#fff;text-decoration:none;font-weight:600;letter-spacing:.06em;box-shadow:0 10px 24px rgba(249,115,22,.35);transition:transform .2s,background .2s}.slide-btn:hover{background:#ea580c;transform:translateY(-2px)}
+.slide-caption h2{margin:0 0 10px;font-size:clamp(34px,5.2vw,58px);line-height:1.08;letter-spacing:.1em;font-weight:700}
+.slide-caption p{margin:0;font-size:clamp(15px,1.8vw,18px);line-height:1.7;opacity:.94}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;
+border:none;background:rgba(10,12,16,.42);backdrop-filter:blur(6px);z-index:3;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.carousel-prev{left:14px}.carousel-next{right:14px}
+ .carousel-dots{z-index:3;position:absolute;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;border:none;background:rgba(255,255,255,.45);cursor:pointer;padding:0}
+.dot.active{background:#fff;transform:scale(1.25)}
+.hero-search{text-align:center;padding:36px 0 8px}
+.hero-search h1{font-size:clamp(30px,5vw,46px);margin:0 0 8px;letter-spacing:.14em}
+.tagline{color:var(--muted);margin:0 0 22px}
+.search-bar{display:flex;gap:10px;max-width:620px;margin:0 auto}
+.search-bar input{flex:1;padding:12px 18px;border-radius:999px;border:1px solid var(--border);
+background:var(--card);color:var(--text);font-size:16px;font-family:inherit;min-width:0}
+.section-title{font-size:24px;margin:40px 0 18px;letter-spacing:.06em}
+.today{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+padding:28px;margin-top:36px;text-align:center}
+.today-label{color:var(--accent);letter-spacing:.4em;margin:0}
+.today h3{font-size:26px;margin:10px 0 4px}.today-lines{font-family:var(--serif);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card,.cat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.cat-card{display:block;color:var(--text)}.cat-card:hover{text-decoration:none;border-color:var(--accent)}
+.cat-card h3{margin:0 0 6px;font-size:24px}.cat-card p{margin:0;color:var(--muted)}
+.card h3{margin:10px 0 4px;font-size:21px}.card h3 a{color:var(--text)}
+.card-author{color:var(--muted);margin:0 0 10px;font-size:14px}
+.card-lines{font-family:var(--serif);margin:0 0 14px;color:var(--text)}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;
+background:var(--accent);color:var(--on-accent);margin-right:8px}
+.tag-soft{background:transparent;border:1px solid var(--border);color:var(--muted)}
+.empty{color:var(--muted)}
+.video-section video{width:100%;border-radius:var(--radius);background:#000;aspect-ratio:16/9}
+.page-head{padding:12px 0 26px}.page-head h1{font-size:36px;margin:0 0 6px;letter-spacing:.1em}
+.page-head p{color:var(--muted);margin:0 0 20px}.page-head .search-bar{margin:0}
+.poem-page{max-width:760px;margin:0 auto}
+.crumb{color:var(--muted);font-size:14px}
+.poem-page h1{text-align:center;font-size:34px;letter-spacing:.08em;margin:18px 0 6px}
+.poem-author{text-align:center;color:var(--muted)}
+.poem-body{text-align:center;font-family:var(--serif);font-size:20px;line-height:2.1;
+background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:36px 24px;margin:26px 0}
+.poem-body p{margin:0}
+.poem-note{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 26px;margin:18px 0}
+.poem-note h2{margin-top:0;font-size:20px}
+.poem-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:26px 0}
+.comments{margin-top:40px}
+.comment-form{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;display:grid;gap:14px}
+.comment-form label,.auth-card label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.comment-form input,.comment-form textarea,.auth-card input{padding:11px 14px;border:1px solid var(--border);
+border-radius:10px;background:var(--bg);color:var(--text);font-size:16px;font-family:inherit;width:100%}
+.comment-list{list-style:none;padding:0;display:grid;gap:14px;margin:20px 0}
+.comment{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 20px}
+.comment-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.comment-head time{color:var(--muted);font-size:13px}
+.comment-del{margin-left:auto;border:none;background:none;color:#c0392b;cursor:pointer;font-size:14px}
+.comment p{margin:8px 0 0;white-space:pre-wrap;word-break:break-word}
+.form-note{color:var(--muted);font-size:13px;margin:0}
+.form-error{color:#c0392b;margin:0}
+.auth-card{max-width:440px;margin:36px auto;background:var(--card);border:1px solid var(--border);
+border-radius:var(--radius);padding:34px}
+.auth-card h1{text-align:center;margin-top:0;letter-spacing:.2em}
+.auth-card form{display:grid;gap:16px}
+.poet-detail{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;margin-bottom:8px}
+.site-footer{border-top:1px solid var(--border);color:var(--muted);padding:28px 0;font-size:14px;text-align:center}
+@media(max-width:640px){.carousel{aspect-ratio:4/3}.slide-caption{left:20px;bottom:44px}
+.header-inner{gap:12px}.nav-links{order:3;width:100%}.poem-body{font-size:18px}}
+
+/* ===== 暖灰底色 + 层次纹理（山青水秀版） ===== */
+body{
+  background:
+    radial-gradient(900px 480px at 85% -80px, rgba(249,115,22,.10), transparent 60%),
+    radial-gradient(760px 460px at -120px 320px, rgba(20,120,120,.10), transparent 62%),
+    linear-gradient(180deg,#f4f1ea 0%,#efe9df 46%,#ece5d8 100%);
+  background-attachment:fixed;
+}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(28,31,34,.055) 1px,transparent 1.4px);
+  background-size:22px 22px}
+.site-header{box-shadow:0 6px 24px rgba(60,50,30,.08)}
+.brand{position:relative;padding-left:16px}
+.brand::before{content:"";position:absolute;left:0;top:18%;height:64%;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,#f97316,#14b8a6)}
+.nav-links a{border-radius:999px;padding:4px 12px;transition:background .2s,color .2s}
+.nav-links a:hover{background:rgba(28,31,34,.06);text-decoration:none}
+.nav-links a.active{background:#16181b;color:#fff;border-bottom:none}
+.btn{background:rgba(255,253,248,.75);box-shadow:0 2px 8px rgba(60,50,30,.07)}
+.btn:hover{border-color:#c9bda6;transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,#26292e,#101214);box-shadow:0 8px 20px rgba(16,18,20,.22)}
+.btn-primary:hover{color:#fff}
+.section-title{position:relative;padding-left:16px}
+.section-title::before{content:"";position:absolute;left:0;top:12%;height:76%;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,#f97316,#fbbf24)}
+.today{background:linear-gradient(135deg,#173f3d 0%,#14532d 55%,#0f766e 130%);color:#f7f3ea;
+  border:none;box-shadow:0 20px 44px rgba(15,60,55,.28)}
+.today .today-label{color:#fdba74}
+.today .card-author{color:rgba(247,243,234,.78)}
+.card,.cat-card,.poem-body,.poem-note,.comment-form,.comment,.auth-card,.poet-detail{
+  background:linear-gradient(180deg,#fffdf8,#fbf7ee);
+  box-shadow:0 10px 28px rgba(74,60,36,.09),inset 0 1px 0 rgba(255,255,255,.8)}
+.card:hover,.cat-card:hover{box-shadow:0 18px 38px rgba(74,60,36,.15)}
+.grid-3 .cat-card:nth-child(1){background:linear-gradient(150deg,#fff7ed,#ffedd5)}
+.grid-3 .cat-card:nth-child(2){background:linear-gradient(150deg,#f0fdfa,#ccfbf1)}
+.grid-3 .cat-card:nth-child(3){background:linear-gradient(150deg,#eff6ff,#dbeafe)}
+.tag{background:linear-gradient(135deg,#f97316,#ea580c)}
+.tag-soft{background:rgba(255,253,248,.7)}
+.search-bar input{background:#fffdf8;box-shadow:0 8px 22px rgba(74,60,36,.10);border-color:#d8cdb8}
+.search-bar input:focus,.comment-form input:focus,.comment-form textarea:focus,.auth-card input:focus{
+  outline:2px solid rgba(249,115,22,.45);border-color:#f97316}
+.comment-form input,.comment-form textarea,.auth-card input{background:#f7f3ea}
+.video-section video{box-shadow:0 22px 50px rgba(30,30,30,.25);border:1px solid rgba(28,31,34,.15)}
+.page-head{background:linear-gradient(120deg,rgba(249,115,22,.10),rgba(20,184,166,.10));
+  border:1px solid #e2d9c8;border-radius:var(--radius);padding:26px 28px;margin-bottom:26px}
+.auth-card{box-shadow:0 24px 54px rgba(74,60,36,.16)}
+.site-footer{margin-top:20px;border-top:none;color:#d8d2c6;
+  background:linear-gradient(135deg,#191c1f,#23272c 60%,#173f3d)}
+.site-footer a{color:#fdba74}
+::selection{background:#fed7aa}
+
+.today a{color:#fff7ed}
+
+/* ===== v3：背景再加深一档（暖沙 + 浅青灰） ===== */
+:root{--bg:#e6ddcb;--card:#f6f0e2;--border:#cdbfa4;--header:rgba(230,221,203,.94);--muted:#55605c}
+body{background:
+  radial-gradient(900px 480px at 85% -80px, rgba(249,115,22,.14), transparent 60%),
+  radial-gradient(820px 520px at -120px 340px, rgba(20,120,110,.16), transparent 62%),
+  linear-gradient(180deg,#e8e0d0 0%,#e2ddcb 42%,#dfe8e2 100%);
+  background-attachment:fixed}
+body::before{opacity:.65;background-image:radial-gradient(rgba(24,40,38,.07) 1px,transparent 1.4px)}
+.card,.cat-card,.poem-body,.poem-note,.comment-form,.comment,.auth-card,.poet-detail{
+  background:linear-gradient(180deg,#f8f2e4,#f1e9d7);
+  border-color:#cdbfa4;box-shadow:0 12px 30px rgba(70,58,32,.14),inset 0 1px 0 rgba(255,255,255,.65)}
+.grid-3 .cat-card:nth-child(1){background:linear-gradient(150deg,#fbe8cf,#f6d7ae)}
+.grid-3 .cat-card:nth-child(2){background:linear-gradient(150deg,#d3ece2,#aed8c9)}
+.grid-3 .cat-card:nth-child(3){background:linear-gradient(150deg,#d7e5ef,#b3cbdf)}
+.search-bar input{background:#f8f2e4;border-color:#c4b393}
+.comment-form input,.comment-form textarea,.auth-card input{background:#ece3d0}
+.page-head{background:linear-gradient(120deg,rgba(249,115,22,.16),rgba(20,150,135,.16));border-color:#cdbfa4}
+.btn{background:rgba(248,242,228,.85)}
+.tag-soft{background:rgba(248,242,228,.75)}
+.btn-primary{background:linear-gradient(135deg,#26292e,#101214);color:#fff;border-color:#101214}
+
+/* ===== 今日一诗：换一首 ===== */
+.today{position:relative}
+.today-body{transition:opacity .22s ease,transform .22s ease}
+.today-fading .today-body{opacity:0;transform:translateY(6px)}
+.today-refresh{margin-top:20px;padding:9px 22px;border-radius:999px;cursor:pointer;
+  font-size:15px;letter-spacing:.12em;color:#fff7ed;
+  background:rgba(255,247,237,.10);border:1px solid rgba(253,186,116,.65);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.today-refresh:hover{background:rgba(253,186,116,.22);border-color:#fdba74;transform:translateY(-1px)}
+.today-refresh:active{transform:translateY(0) scale(.98)}
+.today-refresh:focus-visible{outline:2px solid #fdba74;outline-offset:3px}
+
+/* ===== 二级页独立评论区 ===== */
+.page-comments{margin-top:48px;padding-top:8px}
+.page-comments .section-title{position:relative;padding-left:16px}
+.page-comments .section-title::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,#f97316,#149687)}
+.comments-desc{color:var(--muted);margin:-6px 0 18px 16px}
+.page-comments .comment-form{border-top:3px solid rgba(20,150,135,.45)}
+.page-comments .comment{border-left:3px solid rgba(249,115,22,.55)}
+
+/* ===== 白昼手帐 / 清新纸艺版 UI（山青水秀） ===== */
+:root{--tape:rgba(20,150,135,.38);--tape2:rgba(249,115,22,.34);
+--paper:#f8f2e2;--ink:#23403c;--hand:"KaiTi","STKaiti","Noto Serif SC","Songti SC",serif}
+/* 手帐纸面：暖沙浅青 + 点阵 + 横线微纹 */
+body{background:
+  radial-gradient(rgba(35,64,60,.10) 1.1px,transparent 1.6px) 0 0/22px 22px,
+  radial-gradient(900px 480px at 85% -80px,rgba(249,115,22,.15),transparent 60%),
+  radial-gradient(820px 520px at -120px 340px,rgba(20,150,135,.17),transparent 62%),
+  linear-gradient(180deg,#ece2cc 0%,#e6e0cb 42%,#dfe9df 100%);
+  background-attachment:fixed}
+body::before{display:none}
+.site-header{background:rgba(243,236,218,.94);border-bottom:2px dashed rgba(20,120,110,.35);
+  box-shadow:0 4px 0 rgba(90,75,45,.08)}
+.brand{font-family:var(--hand);font-size:25px;color:var(--ink);transform:rotate(-1.6deg);display:inline-block;padding-left:10px}
+.brand::before{left:-2px;top:52%;height:46%;width:104%;border-radius:3px;z-index:-1;
+  background:repeating-linear-gradient(45deg,var(--tape) 0 8px,rgba(20,150,135,.26) 8px 16px);transform:rotate(-1deg)}
+.brand::after{content:" ✎";font-size:15px;color:#e06a12}
+.nav-links a{position:relative;font-family:var(--hand);font-size:17px;color:#3d5a55}
+.nav-links a:hover{background:rgba(20,150,135,.12)}
+.nav-links a.active{background:repeating-linear-gradient(45deg,var(--tape2) 0 8px,rgba(249,115,22,.24) 8px 16px);
+  color:#7c3a06;border-radius:3px;padding:4px 12px;transform:rotate(-1.2deg);box-shadow:1px 2px 0 rgba(90,75,45,.18)}
+.btn{border-radius:4px 14px 4px 14px;border:1.5px dashed rgba(35,64,60,.45);transform:rotate(-.4deg);
+  background:#fbf6e8;box-shadow:2px 3px 0 rgba(90,75,45,.20);color:var(--ink)}
+.btn:hover{transform:rotate(0) translateY(-1px);box-shadow:3px 4px 0 rgba(90,75,45,.22)}
+.btn-primary{background:linear-gradient(100deg,#149687,#0f766e);border:1.5px dashed rgba(255,255,255,.55);
+  color:#fff;box-shadow:2px 3px 0 rgba(15,80,72,.35)}
+.btn-primary:hover{color:#fff}
+/* 标题：胶带高亮 + 手写感 */
+.section-title{font-family:var(--hand);font-size:27px;color:var(--ink);display:inline-block;
+  position:relative;padding:2px 16px;transform:rotate(-1deg);letter-spacing:.1em}
+.section-title::before{content:"";position:absolute;inset:0;left:0;top:0;width:auto;height:auto;
+  background:repeating-linear-gradient(45deg,var(--tape) 0 9px,rgba(20,150,135,.25) 9px 18px);
+  border-radius:3px;z-index:-1;transform:rotate(.7deg)}
+.page-comments .section-title::before{background:repeating-linear-gradient(45deg,var(--tape2) 0 9px,rgba(249,115,22,.22) 9px 18px)}
+.hero-search h1,.page-head h1,.poem-page h1,.auth-card h1,.slide-caption h2,.cat-card h3,.card h3{font-family:var(--hand)}
+.hero-search h1{color:var(--ink);transform:rotate(-.6deg)}
+.tagline{font-family:var(--hand);font-size:17px;color:#4a6a63}
+.tagline::before{content:"— ";color:#e06a12}.tagline::after{content:" —";color:#e06a12}
+.search-bar input{border-radius:6px 18px 6px 18px;border:1.5px dashed rgba(35,64,60,.45);
+  background:#fbf6e8;box-shadow:2px 3px 0 rgba(90,75,45,.16)}
+/* 轮播 = 手帐里贴的照片：白边相框 + 胶带角 + 微倾斜 */
+.carousel{border-radius:6px;border:10px solid #fffdf4;transform:rotate(-.35deg);
+  box-shadow:5px 8px 0 rgba(90,75,45,.22),0 24px 50px rgba(70,58,32,.25)}
+.carousel::before,.carousel::after{content:"";position:absolute;top:8px;width:118px;height:28px;z-index:5;pointer-events:none;
+  background:repeating-linear-gradient(45deg,var(--tape) 0 8px,rgba(20,150,135,.26) 8px 16px);
+  border-left:1px dashed rgba(255,255,255,.6);border-right:1px dashed rgba(255,255,255,.6)}
+.carousel::before{left:30px;transform:rotate(-7deg)}
+.carousel::after{right:30px;transform:rotate(6deg);
+  background:repeating-linear-gradient(45deg,var(--tape2) 0 8px,rgba(249,115,22,.24) 8px 16px)}
+.slide-caption{transform:rotate(-.6deg)}
+.slide-kicker{border-radius:3px;border:none;transform:rotate(-2deg);color:#fff8ea;font-family:var(--hand);
+  background:repeating-linear-gradient(45deg,rgba(249,115,22,.75) 0 8px,rgba(234,88,12,.65) 8px 16px);backdrop-filter:none}
+.slide-btn{border-radius:4px 16px 4px 16px;transform:rotate(-1deg);box-shadow:2px 3px 0 rgba(0,0,0,.30)}
+.carousel-btn{border-radius:4px 12px 4px 12px;background:rgba(251,246,232,.85);color:var(--ink);
+  box-shadow:2px 3px 0 rgba(90,75,45,.25)}
+.dot{border-radius:3px;width:16px;height:6px;background:rgba(255,253,244,.55)}
+.dot.active{background:#f97316}
+/* 卡片 = 贴在手帐页上的纸片 */
+.card,.cat-card,.poem-body,.poem-note,.comment,.comment-form,.auth-card,.poet-detail,.page-head{
+  position:relative;border:1.5px dashed rgba(35,64,60,.38);border-radius:6px;
+  box-shadow:3px 5px 0 rgba(90,75,45,.18),0 14px 30px rgba(70,58,32,.12)}
+.card,.poem-note,.comment,.comment-form,.auth-card,.poet-detail{
+  background:linear-gradient(165deg,#fbf6e8,#f4ecd8)}
+.grid .card:nth-child(odd){transform:rotate(-.7deg)}
+.grid .card:nth-child(even){transform:rotate(.6deg)}
+.grid .card:hover,.cat-card:hover{transform:rotate(0) translateY(-3px);transition:transform .25s}
+.cat-card:nth-child(1){transform:rotate(-1.1deg)} .cat-card:nth-child(2){transform:rotate(.9deg)} .cat-card:nth-child(3){transform:rotate(-.6deg)}
+/* 胶带条（青绿/橙交替） */
+.card::before,.cat-card::before,.today::before,.auth-card::before,.poem-body::before,.comment-form::before,.page-head::before{
+  content:"";position:absolute;top:-13px;left:50%;width:94px;height:25px;z-index:2;pointer-events:none;
+  transform:translateX(-50%) rotate(-2.5deg);
+  background:repeating-linear-gradient(45deg,var(--tape) 0 8px,rgba(20,150,135,.26) 8px 16px);
+  border-left:1px dashed rgba(255,255,255,.65);border-right:1px dashed rgba(255,255,255,.65)}
+.grid .card:nth-child(even)::before,.cat-card:nth-child(2)::before,.comment-form::before{
+  background:repeating-linear-gradient(45deg,var(--tape2) 0 8px,rgba(249,115,22,.24) 8px 16px);
+  transform:translateX(-50%) rotate(2.2deg)}
+/* 今日一诗：青绿便签纸 + 日期印章 */
+.today{position:relative;margin-top:52px;transform:rotate(-.45deg);border-radius:6px;
+  border:1.5px dashed rgba(255,248,234,.55);
+  box-shadow:4px 6px 0 rgba(15,80,72,.30),0 20px 44px rgba(15,60,55,.28)}
+.today::after{content:"今日";position:absolute;right:20px;top:18px;width:52px;height:52px;z-index:2;
+  display:flex;align-items:center;justify-content:center;font-family:var(--hand);font-size:17px;
+  color:#ffd9ae;border:2px solid rgba(255,217,174,.75);border-radius:50%;transform:rotate(10deg);
+  letter-spacing:.1em;pointer-events:none}
+.today-label{font-family:var(--hand);font-size:17px}
+.today h3{font-family:var(--hand)}
+.today-refresh{border-radius:4px 14px 4px 14px;transform:rotate(-1deg);font-family:var(--hand)}
+.tag{border-radius:3px;transform:rotate(-2deg);display:inline-block;font-family:var(--hand);
+  box-shadow:1px 2px 0 rgba(90,75,45,.22)}
+.tag-soft{border:1.5px dashed rgba(35,64,60,.40);box-shadow:none}
+.page-head{transform:rotate(-.35deg);margin-top:14px;
+  background:linear-gradient(150deg,#f3ecd9,#e3eee2)}
+.page-head h1{color:var(--ink)}
+/* 诗词正文 = 横线稿纸 */
+.poem-body{transform:rotate(-.3deg);margin-top:40px;background:
+  repeating-linear-gradient(transparent 0 41px,rgba(20,120,110,.16) 41px 42px),
+  linear-gradient(165deg,#fbf6e8,#f4ecd8)}
+.poem-page h1{color:var(--ink);transform:rotate(-.5deg)}
+.comment{transform:rotate(-.3deg)} .comment:nth-child(even){transform:rotate(.4deg)}
+.page-comments .comment{border-left:1.5px dashed rgba(249,115,22,.65)}
+.page-comments .comment-form{border-top:1.5px dashed rgba(35,64,60,.38)}
+.comment-form input,.comment-form textarea,.auth-card input{
+  border:1.5px dashed rgba(35,64,60,.42);border-radius:4px 12px 4px 12px;background:#f7f1de}
+.auth-card{transform:rotate(-.55deg);margin-top:56px}
+.video-section video{border-radius:6px;border:8px solid #fffdf4;transform:rotate(.3deg);
+  box-shadow:5px 8px 0 rgba(90,75,45,.22),0 22px 50px rgba(70,58,32,.25)}
+.site-footer{font-family:var(--hand);border-top:2px dashed rgba(255,248,234,.35)}
+@media(max-width:640px){.carousel{border-width:6px}.card::before,.cat-card::before{width:64px}
+  .today::after{width:42px;height:42px;font-size:14px;right:12px}}
